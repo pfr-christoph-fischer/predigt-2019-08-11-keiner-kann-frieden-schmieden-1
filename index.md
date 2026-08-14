@@ -10,7 +10,7 @@ summary: "\"Schwerter zu Pflugscharen\" -- das klingt super und wäre in unserer
 source: pfarrplaner
 source_id: "108@www.pfarrplaner.de"
 cover_alt: "Titelbild zur Predigt \"Keiner kann Frieden schmieden\"."
-audio: audio.mp3
+audio: keiner-kann-frieden-schmieden-1.mp3
 audio_duration: "19:57"
 legacy_id: 108
 events:
